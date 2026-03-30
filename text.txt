@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>555 Lifestyle Clothing</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #000;
+      color: #fff;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px;
+      background: #111;
+      position: sticky;
+      top: 0;
+    }
+
+    header h1 {
+      color: #ff0000;
+      margin: 0;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+    }
+
+    .hero {
+      height: 90vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background: linear-gradient(black, #111);
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      padding: 12px 25px;
+      background: #ff0000;
+      border: none;
+      color: white;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .products {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: #111;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>555 Lifestyle</h1>
+  <nav>
+    <a href="#shop">Shop</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>555 Lifestyle Clothing</h2>
+  <p>Elevate Your Style. Live the 555 Way.</p>
+  <button class="btn" onclick="document.getElementById('shop').scrollIntoView()">Shop Now</button>
+</section>
+
+<section id="shop" class="products">
+  <h2>Featured Drops</h2>
+
+  <div class="product-grid">
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x300" alt="Shirt">
+      <h3>555 Tee</h3>
+      <p>$25</p>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x300" alt="Hoodie">
+      <h3>555 Hoodie</h3>
+      <p>$50</p>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x300" alt="Hat">
+      <h3>555 Hat</h3>
+      <p>$20</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" class="products">
+  <h2>Contact</h2>
+  <p>Email: yourbrand@email.com</p>
+  <p>Instagram: @555lifestyle</p>
+</section>
+
+<footer>
+  <p>© 2026 555 Lifestyle Clothing</p>
